@@ -463,8 +463,7 @@ where
     /// # Example
     ///
     /// ```
-    /// # extern crate web_time;
-    /// # use web_time::Duration;
+    /// # use core::time::Duration;
     /// # use argmin::core::{PopulationState, State, ArgminFloat, TerminationStatus};
     /// let state: PopulationState<Vec<f64>, f64> = PopulationState::new();
     /// # assert!(state.individual.is_none());
@@ -631,8 +630,7 @@ where
     /// # Example
     ///
     /// ```
-    /// # extern crate web_time;
-    /// # use web_time::Duration;
+    /// # use core::time::Duration;
     /// # use argmin::core::{PopulationState, State, ArgminFloat, TerminationReason};
     /// # let mut state: PopulationState<Vec<f64>, f64> = PopulationState::new();
     /// let state = state.time(Some(Duration::from_nanos(12)));
@@ -769,8 +767,7 @@ where
     /// # Example
     ///
     /// ```
-    /// # extern crate web_time;
-    /// # use web_time::Duration;
+    /// # use core::time::Duration;
     /// # use argmin::core::{PopulationState, State, ArgminFloat};
     /// # let mut state: PopulationState<Vec<f64>, f64> = PopulationState::new();
     /// let time = state.get_time();

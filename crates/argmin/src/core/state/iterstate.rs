@@ -1003,8 +1003,7 @@ where
     /// # Example
     ///
     /// ```
-    /// # extern crate web_time;
-    /// # use web_time::Duration;
+    /// # use core::time::Duration;
     /// # use argmin::core::{IterState, State, ArgminFloat, TerminationStatus};
     /// let state: IterState<Vec<f64>, Vec<f64>, Vec<Vec<f64>>, Vec<Vec<f64>>, Vec<f64>, f64> = IterState::new();
     /// # assert!(state.param.is_none());
@@ -1187,8 +1186,7 @@ where
     /// # Example
     ///
     /// ```
-    /// # extern crate web_time;
-    /// # use web_time::Duration;
+    /// # use core::time::Duration;
     /// # use argmin::core::{IterState, State, ArgminFloat, TerminationReason};
     /// # let mut state: IterState<Vec<f64>, (), (), (), (), f64> = IterState::new();
     /// let state = state.time(Some(Duration::from_nanos(12)));
@@ -1325,8 +1323,7 @@ where
     /// # Example
     ///
     /// ```
-    /// # extern crate web_time;
-    /// # use web_time::Duration;
+    /// # use core::time::Duration;
     /// # use argmin::core::{IterState, State, ArgminFloat};
     /// # let mut state: IterState<Vec<f64>, (), (), (), (), f64> = IterState::new();
     /// let time = state.get_time();

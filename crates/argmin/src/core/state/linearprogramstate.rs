@@ -184,8 +184,7 @@ where
     /// # Example
     ///
     /// ```
-    /// # extern crate web_time;
-    /// # use web_time::Duration;
+    /// # use core::time::Duration;
     /// # use std::collections::HashMap;
     /// # use argmin::core::TerminationStatus;
     /// use argmin::core::{LinearProgramState, State};
@@ -352,8 +351,7 @@ where
     /// # Example
     ///
     /// ```
-    /// # extern crate web_time;
-    /// # use web_time::Duration;
+    /// # use core::time::Duration;
     /// # use argmin::core::{LinearProgramState, State, ArgminFloat, TerminationReason};
     /// # let mut state: LinearProgramState<Vec<f64>, f64> = LinearProgramState::new();
     /// let state = state.time(Some(Duration::from_nanos(12)));
@@ -490,8 +488,7 @@ where
     /// # Example
     ///
     /// ```
-    /// # extern crate web_time;
-    /// # use web_time::Duration;
+    /// # use core::time::Duration;
     /// # use argmin::core::{LinearProgramState, State, ArgminFloat};
     /// # let mut state: LinearProgramState<Vec<f64>, f64> = LinearProgramState::new();
     /// let time = state.get_time();
