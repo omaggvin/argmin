@@ -9,7 +9,7 @@ use crate::core::{ArgminFloat, Problem, State, TerminationReason, TerminationSta
 #[cfg(feature = "serde1")]
 use serde::{Deserialize, Serialize};
 use std::collections::HashMap;
-use web_time::Duration;
+use core::time::Duration;
 
 /// Maintains the state from iteration to iteration of a solver
 ///

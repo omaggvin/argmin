@@ -15,7 +15,7 @@ pub use populationstate::PopulationState;
 
 use crate::core::{ArgminFloat, Problem, TerminationReason, TerminationStatus};
 use std::collections::HashMap;
-use web_time::Duration;
+use core::time::Duration;
 
 /// Minimal interface which struct used for managing state in solvers have to implement.
 ///
